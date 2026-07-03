@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sravan Katukuri - Software Engineer & AI/ML Student Portfolio">
+    <title>Sravan Katukuri | Portfolio</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Icons (Phosphor Icons) -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    
+    <!-- Vanilla Tilt for 3D Cards -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.0/vanilla-tilt.min.js"></script>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <!-- Cinematic Noise Overlay -->
+    <div class="noise-overlay"></div>
+
+    <!-- Scroll Progress -->
+    <div class="scroll-progress" id="scroll-progress"></div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot" data-cursor-dot></div>
+    <div class="cursor-outline" data-cursor-outline></div>
+
+    <!-- Animated Background Elements -->
+    <div class="bg-shape bg-shape-1"></div>
+    <div class="bg-shape bg-shape-2"></div>
+    <div class="bg-shape bg-shape-3"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-content">
+            <a href="#" class="logo">Sravan<span class="accent">.K</span></a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#achievements">Achievements</a></li>
+                <li><a href="#contact" class="nav-btn">Get In Touch</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero section">
+            <div class="hero-container hidden">
+                <div class="hero-text">
+                    <p class="greeting">Hello, my name is</p>
+                    <h1 class="hero-title">Sravan Katukuri</h1>
+                    <h2 class="hero-subtitle">I build <span class="typing-text"></span><span class="cursor">|</span></h2>
+                    <p class="hero-desc">
+                        Enthusiastic Computer Science and Engineering (AI & ML) student with practical exposure to machine learning, programming, and full-stack development. Eager to contribute to forward-thinking teams while building intelligent systems.
+                    </p>
+                    <div class="hero-cta">
+                        <a href="#projects" class="btn btn-primary">View My Work</a>
+                        <a href="https://www.linkedin.com/in/sravan-katukuri-ab92822a9/" target="_blank" class="btn btn-secondary" style="display: flex; align-items: center; gap: 0.5rem;"><i class="ph ph-linkedin-logo" style="font-size: 1.2rem;"></i> LinkedIn</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="image-wrapper">
+                        <!-- Professional Profile Picture -->
+                        <img src="profile_picture.jpeg" alt="Sravan Katukuri Portrait">
+                        <div class="floating-badge badge-1"><i class="ph ph-brain"></i> AI & ML</div>
+                        <div class="floating-badge badge-2"><i class="ph ph-code"></i> Developer</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about section">
+            <div class="section-header hidden">
+                <h2 class="section-title">About <span class="accent">Me</span></h2>
+                <div class="line"></div>
+            </div>
+            <div class="about-content hidden">
+                <div class="about-text glass-card">
+                    <p>I am a B.Tech Computer Science and Engineering student specializing in AI & ML at Vardhaman College of Engineering. I have a strong foundation in backend development, artificial intelligence, and database management.</p>
+                    <p>My journey involves hands-on project development—from full-stack web platforms to machine learning models and desktop applications. I thrive on problem-solving, analytical thinking, and turning complex ideas into scalable software solutions.</p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <h3>7.85</h3>
+                            <p>B.Tech CGPA</p>
+                        </div>
+                        <div class="stat">
+                            <h3>5+</h3>
+                            <p>Major Projects</p>
+                        </div>
+                        <div class="stat">
+                            <h3>2</h3>
+                            <p>Internships</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="education glass-card">
+                    <h3><i class="ph ph-graduation-cap"></i> Education</h3>
+                    <div class="edu-item">
+                        <h4>B.Tech in CSE (AI & ML)</h4>
+                        <p class="edu-school">Vardhaman College of Engineering, Shamshabad</p>
+                        <p class="edu-date">2023 – 2027</p>
+                        <ul class="edu-details">
+                            <li>CGPA: 7.85</li>
+                        </ul>
+                    </div>
+                    <div class="edu-item" style="margin-top: 1rem;">
+                        <h4>Intermediate (MPC)</h4>
+                        <p class="edu-school">Alphores Junior College, Karimnagar</p>
+                        <p class="edu-date">2021 – 2023</p>
+                        <ul class="edu-details">
+                            <li>Percentage: 96.3%</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="experience section">
+            <div class="section-header hidden">
+                <h2 class="section-title">Professional <span class="accent">Experience</span></h2>
+                <div class="line"></div>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item hidden">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-card">
+                        <span class="timeline-date">Feb 2026 – Apr 2026</span>
+                        <h3 style="display: flex; align-items: center; gap: 0.5rem;">Artificial Intelligence Intern (Voice-Based Systems) <a href="https://github.com/sravan1141/VoiceMailAssist" target="_blank" style="color: var(--text-secondary); transition: color 0.3s;" onmouseover="this.style.color='var(--accent)'" onmouseout="this.style.color='var(--text-secondary)'"><i class="ph ph-github-logo"></i></a></h3>
+                        <h4>Infosys Springboard</h4>
+                        <p>Developing a Voice-Based Email and Messaging Assistant integrating Speech-to-Text, Text-to-Speech, and NLP. Implemented features like text summarization, context-aware replies, and Voice PIN authentication. Designed an admin dashboard using Flask and Streamlit and containerized the app with Docker for cloud deployment.</p>
+                    </div>
+                </div>
+                <div class="timeline-item hidden">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-card">
+                        <span class="timeline-date">Feb 2025 – Sep 2025</span>
+                        <h3>Java Programming Intern</h3>
+                        <h4>SURE ProEd</h4>
+                        <p>Developed scalable backend applications and RESTful APIs using Java and Spring Boot. Built and deployed real-time projects implementing clean architecture, CRUD operations, and MongoDB integration, significantly strengthening software development lifecycle practices.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills section">
+            <div class="section-header hidden">
+                <h2 class="section-title">Technical <span class="accent">Skills</span></h2>
+                <div class="line"></div>
+            </div>
+            <div class="skills-grid hidden">
+                <div class="skill-category glass-card">
+                    <h3><i class="ph ph-terminal-window"></i> Languages</h3>
+                    <div class="tags">
+                        <span class="tag">Python</span>
+                        <span class="tag">Java</span>
+                        <span class="tag">C</span>
+                        <span class="tag">JavaScript</span>
+                        <span class="tag">SQL</span>
+                        <span class="tag">HTML & CSS</span>
+                    </div>
+                </div>
+                <div class="skill-category glass-card">
+                    <h3><i class="ph ph-hard-drives"></i> Frameworks</h3>
+                    <div class="tags">
+                        <span class="tag">Spring Boot</span>
+                        <span class="tag">React</span>
+                        <span class="tag">FastAPI</span>
+                        <span class="tag">Flask</span>
+                        <span class="tag">Node.js</span>
+                        <span class="tag">Express.js</span>
+                    </div>
+                </div>
+                <div class="skill-category glass-card">
+                    <h3><i class="ph ph-cloud"></i> Tools & Cloud</h3>
+                    <div class="tags">
+                        <span class="tag">AWS</span>
+                        <span class="tag">Docker</span>
+                        <span class="tag">Git & GitHub</span>
+                        <span class="tag">Maven & Gradle</span>
+                    </div>
+                </div>
+                <div class="skill-category glass-card">
+                    <h3><i class="ph ph-database"></i> Databases</h3>
+                    <div class="tags">
+                        <span class="tag">MySQL</span>
+                        <span class="tag">MongoDB</span>
+                        <span class="tag">SQLite</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects section">
+            <div class="section-header hidden">
+                <h2 class="section-title"><span class="accent">Projects</span></h2>
+                <div class="line"></div>
+            </div>
+            <div class="projects-grid">
+                
+                <div class="project-card glass-card hidden">
+                    <div class="project-content">
+                        <div class="project-top">
+                            <i class="ph ph-brain folder-icon"></i>
+                            <div class="project-links">
+                                <a href="https://github.com/sravan1141/Construction-Site-Safety-AI" target="_blank"><i class="ph ph-github-logo"></i></a>
+                            </div>
+                        </div>
+                        <h3 class="project-title">Construction Site Safety AI – Detect Workers Without Helmets or Vests(DL)</h3>
+                        <p class="project-desc">Built a hybrid topic modeling system combining LDA with contextual embeddings to improve semantic topic discovery. Used Gensim and Sentence-Transformers with Scikit-learn for clustering, evaluation, and interactive topic visualization.</p>
+                        <div class="project-tech">
+                            <span>Deep Learning</span>
+                            <span>Gensim</span>
+                            <span>Sentence-Transformers</span>
+                            <span>Scikit-learn</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card glass-card hidden">
+                    <div class="project-content">
+                        <div class="project-top">
+                            <i class="ph ph-tree-structure folder-icon"></i>
+                            <div class="project-links">
+                                <a href="https://github.com/sravan1141/Advancing-Topic-Modeling-with-Probabilistic-Clustering-and-Contextual-Embeddings" target="_blank"><i class="ph ph-github-logo"></i></a>
+                            </div>
+                        </div>
+                        <h3 class="project-title">Advancing Topic Modeling with Probabilistic Clustering and Contextual Embeddings</h3>
+                        <p class="project-desc">Built a hybrid topic modeling system combining LDA and contextual embeddings. Used Gensim, Sentence-Transformers, and Scikit-learn for clustering, evaluation, and visualization. Designed an interactive interface to explore topics and document relationships.</p>
+                        <div class="project-tech">
+                            <span>Topic Modeling</span>
+                            <span>Gensim</span>
+                            <span>Scikit-learn</span>
+                            <span>Clustering</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card glass-card hidden">
+                    <div class="project-content">
+                        <div class="project-top">
+                            <i class="ph ph-chart-line-up folder-icon"></i>
+                            <div class="project-links">
+                                <a href="https://github.com/sravan1141"><i class="ph ph-github-logo"></i></a>
+                            </div>
+                        </div>
+                        <h3 class="project-title">Price Tracking and Monitoring System</h3>
+                        <p class="project-desc">Built a Java-based price tracking application to monitor product prices across multiple online retailers using automated web scraping. Implemented MVC architecture with CSV-based persistence and graphical price trend visualization.</p>
+                        <div class="project-tech">
+                            <span>Java</span>
+                            <span>Web Scraping</span>
+                            <span>MVC</span>
+                            <span>CSV Persistence</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card glass-card hidden">
+                    <div class="project-content">
+                        <div class="project-top">
+                            <i class="ph ph-video folder-icon"></i>
+                            <div class="project-links">
+                                <a href="https://github.com/sravan1141"><i class="ph ph-github-logo"></i></a>
+                            </div>
+                        </div>
+                        <h3 class="project-title">Instagram Video Downloader with GUI</h3>
+                        <p class="project-desc">Built a Java-based desktop application to download Instagram videos using a modern GUI. Integrated yt-dlp with multi-threaded download handling, progress tracking, and robust error management.</p>
+                        <div class="project-tech">
+                            <span>Java</span>
+                            <span>GUI</span>
+                            <span>yt-dlp</span>
+                            <span>Multithreading</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Certifications & Achievements -->
+        <section id="achievements" class="achievements section">
+            <div class="section-header hidden">
+                <h2 class="section-title">Certifications & <span class="accent">Achievements</span></h2>
+                <div class="line"></div>
+            </div>
+            <div class="about-content hidden" style="grid-template-columns: 1fr 1fr; align-items: start;">
+                <div class="glass-card">
+                    <h3><i class="ph ph-certificate"></i> Certifications</h3>
+                    <div class="award-list" style="margin-top: 1.5rem;">
+                        
+                        <a href="artificial intelligence and macchine learning-nielit.pdf" target="_blank" class="achievement-card" style="display: block; text-decoration: none;">
+                            <div class="achievement-slider">
+                                <div class="slider-images" style="color: var(--accent); font-size: 1.1rem; font-weight: 500; letter-spacing: 1px; flex-direction: column; gap: 0.5rem;">
+                                    <i class="ph ph-arrow-square-out" style="font-size: 2rem;"></i>
+                                    Click to view certificate
+                                </div>
+                            </div>
+                            <div class="achievement-info">
+                                <h4>Artificial Intelligence Application Developer</h4>
+                                <p>NIELIT (NCVET / NSQF)</p>
+                            </div>
+                        </a>
+
+                        <a href="salesforce-agentforce specialist.pdf" target="_blank" class="achievement-card" style="display: block; text-decoration: none;">
+                            <div class="achievement-slider">
+                                <div class="slider-images" style="color: var(--accent); font-size: 1.1rem; font-weight: 500; letter-spacing: 1px; flex-direction: column; gap: 0.5rem;">
+                                    <i class="ph ph-arrow-square-out" style="font-size: 2rem;"></i>
+                                    Click to view certificate
+                                </div>
+                            </div>
+                            <div class="achievement-info">
+                                <h4>Salesforce Certified Agentforce Specialist</h4>
+                                <p>Salesforce</p>
+                            </div>
+                        </a>
+
+                        <a href="Programming In Java.pdf" target="_blank" class="achievement-card" style="display: block; text-decoration: none;">
+                            <div class="achievement-slider">
+                                <div class="slider-images" style="color: var(--accent); font-size: 1.1rem; font-weight: 500; letter-spacing: 1px; flex-direction: column; gap: 0.5rem;">
+                                    <i class="ph ph-arrow-square-out" style="font-size: 2rem;"></i>
+                                    Click to view certificate
+                                </div>
+                            </div>
+                            <div class="achievement-info">
+                                <h4>Programming in Java (Elite)</h4>
+                                <p>NPTEL, IIT Kharagpur</p>
+                            </div>
+                        </a>
+
+                        <a href="IEEE.pdf" target="_blank" class="achievement-card" style="display: block; text-decoration: none;">
+                            <div class="achievement-slider">
+                                <div class="slider-images" style="color: var(--accent); font-size: 1.1rem; font-weight: 500; letter-spacing: 1px; flex-direction: column; gap: 0.5rem;">
+                                    <i class="ph ph-arrow-square-out" style="font-size: 2rem;"></i>
+                                    Click to view certificate
+                                </div>
+                            </div>
+                            <div class="achievement-info">
+                                <h4>Embedded and Application IoT Program</h4>
+                                <p>IEEE</p>
+                            </div>
+                        </a>
+
+                    </div>
+                </div>
+                
+                <div class="glass-card">
+                    <h3><i class="ph ph-trophy"></i> Achievements</h3>
+                    <div class="award-list" style="margin-top: 1.5rem;">
+                        
+                        <!-- SIH (Single Image) -->
+                        <div class="achievement-card">
+                            <div class="achievement-slider">
+                                <div class="slider-images" id="slider-sih">
+                                    <img src="sih.png" alt="SIH 2025" onclick="openLightbox('sih')">
+                                </div>
+                            </div>
+                            <div class="achievement-info">
+                                <h4>Smart India Hackathon (SIH) 2025</h4>
+                                <p>Qualified Internal Round, selected among top-performing teams.</p>
+                            </div>
+                        </div>
+
+                        <!-- DATANYX (Multiple Images) -->
+                        <div class="achievement-card">
+                            <div class="achievement-slider">
+                                <button class="slider-btn prev" onclick="moveSlider('datanyx', -1, event)">&#10094;</button>
+                                <div class="slider-images" id="slider-datanyx">
+                                    <img src="Datanyx_hackathoon_1.png" alt="DATANYX 1" onclick="openLightbox('datanyx')" style="display: block;">
+                                    <img src="Datanyx_achievement_2.jpeg" alt="DATANYX 2" onclick="openLightbox('datanyx')" style="display: none;">
+                                    <img src="Datanyx_hackathoon_3.png" alt="DATANYX 3" onclick="openLightbox('datanyx')" style="display: none;">
+                                    <img src="Datanyx_hackathoon_4.png" alt="DATANYX 4" onclick="openLightbox('datanyx')" style="display: none;">
+                                </div>
+                                <button class="slider-btn next" onclick="moveSlider('datanyx', 1, event)">&#10095;</button>
+                                <div class="slider-dots" id="dots-datanyx">
+                                    <span class="dot active"></span>
+                                    <span class="dot"></span>
+                                    <span class="dot"></span>
+                                    <span class="dot"></span>
+                                </div>
+                            </div>
+                            <div class="achievement-info">
+                                <h4>1st Runner-Up, DATANYX 2025</h4>
+                                <p>Telangana Datathon (Education Domain) for a scalable data-driven solution.</p>
+                            </div>
+                        </div>
+
+                        <!-- ZENITH (Multiple Images) -->
+                        <div class="achievement-card">
+                            <div class="achievement-slider">
+                                <button class="slider-btn prev" onclick="moveSlider('zenith', -1, event)">&#10094;</button>
+                                <div class="slider-images" id="slider-zenith">
+                                    <img src="Zenith_hackathon_1.png" alt="ZENITH 1" onclick="openLightbox('zenith')" style="display: block;">
+                                    <img src="Zenith_hackathon_2.jpg" alt="ZENITH 2" onclick="openLightbox('zenith')" style="display: none;">
+                                    <img src="Zenith_hackathon_3.png" alt="ZENITH 3" onclick="openLightbox('zenith')" style="display: none;">
+                                    <img src="Zenith_hackathon_4.png" alt="ZENITH 4" onclick="openLightbox('zenith')" style="display: none;">
+                                </div>
+                                <button class="slider-btn next" onclick="moveSlider('zenith', 1, event)">&#10095;</button>
+                                <div class="slider-dots" id="dots-zenith">
+                                    <span class="dot active"></span>
+                                    <span class="dot"></span>
+                                    <span class="dot"></span>
+                                    <span class="dot"></span>
+                                </div>
+                            </div>
+                            <div class="achievement-info">
+                                <h4>Runner-Up, ZENITH 2025</h4>
+                                <p>MLR Institute of Technology (Education Domain), recognized for system design.</p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact section">
+            <div class="contact-box glass-card hidden">
+                <h2 class="section-title">Let's <span class="accent">Connect</span></h2>
+                <p>I am always looking for new opportunities, collaborations, and challenges. Whether you have a question or just want to say hi, my inbox is open!</p>
+                <div style="margin-bottom: 2rem; color: var(--text-secondary);">
+                    <p><i class="ph ph-envelope-simple"></i> sravankatukuri1@gmail.com</p>
+                    <p><i class="ph ph-phone"></i> +91-9346736597</p>
+                </div>
+                <a href="mailto:sravankatukuri1@gmail.com" class="btn btn-primary big-btn">Say Hello <i class="ph ph-paper-plane-tilt"></i></a>
+                
+                <div class="social-links">
+                    <a href="https://www.linkedin.com/in/sravan-katukuri-ab92822a9/" target="_blank" class="social-btn"><i class="ph ph-linkedin-logo"></i> LinkedIn</a>
+                    <a href="https://github.com/sravan1141" class="social-btn"><i class="ph ph-github-logo"></i> GitHub</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Lightbox for Achievements -->
+    <div id="lightbox" class="lightbox">
+        <span class="lightbox-close" onclick="closeLightbox()">&times;</span>
+        <button class="lightbox-prev" onclick="changeLightboxImage(-1)">&#10094;</button>
+        <img id="lightbox-img" src="" alt="Achievement">
+        <button class="lightbox-next" onclick="changeLightboxImage(1)">&#10095;</button>
+        <div id="lightbox-caption" class="lightbox-caption"></div>
+    </div>
+
+    <footer>
+        <p>Designed & Built by Sravan Katukuri &copy; 2024</p>
+    </footer>
+
+</body>
+</html>
